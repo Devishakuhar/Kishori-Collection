@@ -55,15 +55,13 @@ if (process.env.NODE_ENV === 'development') {
 // ==============================
 // API ROUTES
 // ==============================
-// (We will add these in Phase 2 — backend routes)
-// app.use('/api/auth',     authLimiter, require('./routes/authRoutes'));
-// app.use('/api/products', require('./routes/productRoutes'));
-// app.use('/api/users',    require('./routes/userRoutes'));
-// app.use('/api/orders',   require('./routes/orderRoutes'));
-// app.use('/api/cart',     require('./routes/cartRoutes'));
-// app.use('/api/reviews',  require('./routes/reviewRoutes'));
-// app.use('/api/payment',  require('./routes/paymentRoutes'));
-// app.use('/api/ai',       require('./routes/aiRoutes'));
+app.use('/api/auth',     authLimiter, require('./routes/authRoutes'));
+app.use('/api/products', require('./routes/productRoutes'));
+app.use('/api/orders',   require('./routes/orderRoutes'));
+app.use('/api/cart',     require('./routes/cartRoutes'));
+app.use('/api/payment',  require('./routes/paymentRoutes'));
+app.use('/api/admin',    require('./routes/adminRoutes'));
+app.use('/api/ai',       require('./routes/aiRoutes'));
 
 // ==============================
 // HEALTH CHECK

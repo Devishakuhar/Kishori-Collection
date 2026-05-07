@@ -80,3 +80,8 @@ export const updateOrderStatus= (id, status) => API.put(`/admin/orders/${id}`, {
 export const getDashboardStats= ()       => API.get('/admin/stats')
 
 export default API
+
+// Additional helpers
+export const getAllUsers       = ()    => API.get('/admin/users')
+export const toggleUserStatus = (id)  => API.put(`/admin/users/${id}`)
+export const toggleWishlist   = (id)  => API.put(`/products/${id}/wishlist`)
